@@ -57,11 +57,7 @@ export default function Offers() {
               <div className="p-7 flex flex-col flex-1">
                 {/* Header */}
                 <div className="mb-5">
-                  <span
-                    className={`text-xs font-mono tracking-wider ${
-                      offer.highlighted ? 'text-clay' : 'text-clay'
-                    }`}
-                  >
+                  <span className="text-xs font-mono tracking-wider text-clay">
                     {offer.subtitle}
                   </span>
                   <h3

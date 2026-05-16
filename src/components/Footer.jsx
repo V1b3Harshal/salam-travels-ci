@@ -178,8 +178,9 @@ export default function Footer() {
           </div>
 
           <div className="flex gap-4 text-cream/30 text-xs">
-            <a href="#" className="hover:text-cream/60 transition-colors">Mentions légales</a>
-            <a href="#" className="hover:text-cream/60 transition-colors">Confidentialité</a>
+            <a href={`mailto:${EMAIL}`} className="hover:text-cream/60 transition-colors">Contact légal</a>
+            <span className="text-cream/20">·</span>
+            <span>Abidjan, Côte d'Ivoire</span>
           </div>
         </div>
       </div>

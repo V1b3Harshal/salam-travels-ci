@@ -24,7 +24,7 @@ export default function Testimonials() {
   }, [])
 
   return (
-    <section ref={sectionRef} className="section-padding bg-cream px-6">
+    <section id="temoignages" ref={sectionRef} className="section-padding bg-cream px-6">
       <div className="max-w-7xl mx-auto">
         <div className="text-center mb-14">
           <span className="font-mono text-clay text-xs tracking-widest uppercase">Témoignages</span>

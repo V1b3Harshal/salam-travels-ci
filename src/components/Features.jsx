@@ -1,7 +1,7 @@
 import { useState, useEffect, useRef } from 'react'
 import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
-import { Star, FileCheck, Plane, CheckCircle2 } from 'lucide-react'
+import { Star, FileCheck, Plane } from 'lucide-react'
 import { WHATSAPP_LINK } from '../constants'
 
 gsap.registerPlugin(ScrollTrigger)
@@ -148,7 +148,7 @@ function FeaturePlanner() {
     <div className="mt-4 p-3">
       {/* Header */}
       <div className="flex items-center justify-between mb-3 px-1">
-        <span className="text-charcoal/60 font-mono text-xs">Mai 2026</span>
+        <span className="text-charcoal/60 font-mono text-xs">{new Date().toLocaleDateString('fr-FR', { month: 'long', year: 'numeric' })}</span>
         <div className="flex gap-1">
           <div className="w-2 h-2 rounded-full bg-clay/40" />
           <div className="w-2 h-2 rounded-full bg-clay/40" />
