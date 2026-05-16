@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  *, *::before, *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    background-color: #F4F8FF;
+    color: #0C1A3D;
+    font-family: 'Space Grotesk', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+
+  #root {
+    width: 100%;
+    min-height: 100vh;
+  }
+}
+
+@layer utilities {
+  .font-serif-italic {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+  }
+
+  .btn-magnetic {
+    transition: transform 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  }
+  .btn-magnetic:hover {
+    transform: scale(1.03);
+  }
+  .btn-magnetic:active {
+    transform: scale(0.98);
+  }
+
+  .link-lift {
+    transition: transform 0.2s ease;
+    display: inline-block;
+  }
+  .link-lift:hover {
+    transform: translateY(-1px);
+  }
+
+  .card-surface {
+    background: #F4F8FF;
+    border: 1px solid rgba(27, 53, 128, 0.12);
+    border-radius: 2rem;
+    box-shadow: 0 4px 24px rgba(27, 53, 128, 0.08);
+  }
+
+  .section-padding {
+    padding: 6rem 1.5rem;
+  }
+
+  @media (min-width: 1024px) {
+    .section-padding {
+      padding: 8rem 1.5rem;
+    }
+  }
+}
