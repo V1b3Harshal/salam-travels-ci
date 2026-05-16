@@ -55,8 +55,9 @@ export default function Hero() {
         </div>
 
         {/* Pre-title */}
-        <p className="hero-label font-sans text-cream/70 text-lg lg:text-xl font-light tracking-wide mb-3">
-          Salam Travels CI est votre
+        <p className="hero-label font-sans text-2xl lg:text-3xl xl:text-4xl font-semibold tracking-tight mb-4 drop-shadow-lg">
+          <span className="text-clay">Salam Travels CI</span>
+          <span className="text-cream"> est votre</span>
         </p>
 
         {/* Main title */}
