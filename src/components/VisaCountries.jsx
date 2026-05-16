@@ -31,7 +31,7 @@ export default function VisaCountries() {
   }, [])
 
   return (
-    <section id="visa" ref={sectionRef} className="section-padding bg-cream px-6">
+    <section id="visa" ref={sectionRef} className="bg-cream px-6 pt-10 lg:pt-14 pb-24 lg:pb-32">
       <div className="max-w-7xl mx-auto">
         {/* Header */}
         <div className="visa-header text-center mb-14">

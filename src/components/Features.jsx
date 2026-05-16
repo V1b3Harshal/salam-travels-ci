@@ -249,7 +249,7 @@ export default function Features() {
   ]
 
   return (
-    <section id="services" ref={sectionRef} className="section-padding bg-cream">
+    <section id="services" ref={sectionRef} className="bg-cream pt-24 lg:pt-32 pb-10 lg:pb-14">
       <div className="max-w-7xl mx-auto">
         {/* Header */}
         <div className="features-header text-center mb-16">
