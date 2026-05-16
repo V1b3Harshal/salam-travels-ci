@@ -113,7 +113,7 @@ export default function VisaCountries() {
         </div>
 
         {/* Bottom note */}
-        <div className="text-center mt-10 pb-6">
+        <div className="text-center mt-14 pb-10">
           <p className="text-charcoal/40 text-sm font-mono">
             D'autres destinations disponibles — contactez-nous pour votre pays cible
           </p>
