@@ -34,7 +34,7 @@ export default function Footer() {
           {/* Brand */}
           <div className="lg:col-span-1">
             <div className="flex items-center gap-3 mb-4">
-              <img src="/logo.jpg" alt="Salam Travels CI" className="w-12 h-12 rounded-full object-cover ring-2 ring-cream/20 flex-shrink-0" />
+              <img src={`${import.meta.env.BASE_URL}logo.jpg`} alt="Salam Travels CI" className="w-12 h-12 rounded-full object-cover ring-2 ring-cream/20 flex-shrink-0" />
               <div className="flex flex-col items-center leading-none">
                 <span className="font-bold text-cream text-base tracking-tight">Salam Travels</span>
                 <span className="text-[10px] font-semibold tracking-[0.18em] uppercase mt-1 text-clay">Côte d'Ivoire</span>

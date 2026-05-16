@@ -22,7 +22,7 @@ export default function Navbar() {
     <>
       {/* Desktop Pill Navbar */}
       <nav
-        className={`fixed top-5 left-1/2 -translate-x-1/2 z-50 hidden lg:flex items-center gap-2 px-3 py-2 transition-all duration-500 ${
+        className={`fixed top-5 left-1/2 -translate-x-1/2 z-50 hidden lg:flex items-center gap-3 px-5 py-2.5 transition-all duration-500 ${
           scrolled
             ? 'bg-cream/90 backdrop-blur-xl border border-moss/20 shadow-lg rounded-full'
             : 'bg-charcoal/30 backdrop-blur-md border border-cream/20 rounded-full'
@@ -31,17 +31,17 @@ export default function Navbar() {
         {/* Logo + Brand */}
         <a
           href="#accueil"
-          className="flex items-center gap-3 px-4 py-2 rounded-full transition-colors duration-300"
+          className="flex items-center gap-3 px-3 py-1.5 rounded-full transition-colors duration-300"
         >
           <img
-            src="/logo.jpg"
+            src={`${import.meta.env.BASE_URL}logo.jpg`}
             alt="Salam Travels CI"
-            className={`w-11 h-11 rounded-full object-cover ring-2 flex-shrink-0 transition-all duration-300 ${
+            className={`w-14 h-14 rounded-full object-cover ring-2 flex-shrink-0 transition-all duration-300 ${
               scrolled ? 'ring-moss/30' : 'ring-cream/40'
             }`}
           />
           <div className="flex flex-col items-center leading-none">
-            <span className={`text-sm font-bold tracking-tight whitespace-nowrap transition-colors duration-300 ${scrolled ? 'text-moss' : 'text-cream'}`}>
+            <span className={`text-base font-bold tracking-tight whitespace-nowrap transition-colors duration-300 ${scrolled ? 'text-moss' : 'text-cream'}`}>
               Salam Travels
             </span>
             <span className="text-[10px] font-semibold tracking-[0.18em] uppercase mt-0.5 text-clay">
@@ -50,14 +50,14 @@ export default function Navbar() {
           </div>
         </a>
 
-        <div className={`w-px h-5 mx-1 ${scrolled ? 'bg-moss/20' : 'bg-cream/30'}`} />
+        <div className={`w-px h-6 mx-1 ${scrolled ? 'bg-moss/20' : 'bg-cream/30'}`} />
 
         {/* Links */}
         {NAV_LINKS.slice(0, 5).map((link) => (
           <a
             key={link.href}
             href={link.href}
-            className={`px-3 py-1.5 rounded-full text-sm font-medium transition-all duration-200 link-lift ${
+            className={`px-4 py-2 rounded-full text-sm font-medium transition-all duration-200 link-lift ${
               scrolled
                 ? 'text-charcoal/70 hover:text-moss hover:bg-moss/8'
                 : 'text-cream/80 hover:text-cream hover:bg-cream/10'
@@ -72,7 +72,7 @@ export default function Navbar() {
           href={WHATSAPP_LINK}
           target="_blank"
           rel="noopener noreferrer"
-          className="flex items-center gap-1.5 bg-clay text-cream px-4 py-2 rounded-full text-sm font-semibold btn-magnetic ml-1"
+          className="flex items-center gap-1.5 bg-clay text-cream px-5 py-2.5 rounded-full text-sm font-semibold btn-magnetic ml-1"
         >
           <WhatsAppIcon />
           WhatsApp
@@ -90,9 +90,9 @@ export default function Navbar() {
           className="flex items-center gap-3 transition-colors"
         >
           <img
-            src="/logo.jpg"
+            src={`${import.meta.env.BASE_URL}logo.jpg`}
             alt="Salam Travels CI"
-            className={`w-11 h-11 rounded-full object-cover ring-2 flex-shrink-0 transition-all duration-300 ${
+            className={`w-12 h-12 rounded-full object-cover ring-2 flex-shrink-0 transition-all duration-300 ${
               scrolled || menuOpen ? 'ring-moss/30' : 'ring-cream/40'
             }`}
           />
