@@ -1,10 +1,21 @@
-export const WHATSAPP_NUMBER = '+2250711366590'
-export const PHONE_DISPLAY = '+225 07 11 36 65 90'
-export const EMAIL = 'salamtravelsci@gmail.com'
-export const WHATSAPP_MSG = encodeURIComponent(
+// ── Contact ───────────────────────────────────────────────────
+export const WHATSAPP_NUMBER = import.meta.env.VITE_WHATSAPP_NUMBER ?? '+2250711366590'
+export const PHONE_DISPLAY   = import.meta.env.VITE_PHONE_DISPLAY   ?? '+225 07 11 36 65 90'
+export const EMAIL           = import.meta.env.VITE_EMAIL            ?? 'salamtravelsci@gmail.com'
+export const ADDRESS         = import.meta.env.VITE_ADDRESS          ?? 'Abidjan, Côte d\'Ivoire'
+export const WHATSAPP_MSG    = encodeURIComponent(
+  import.meta.env.VITE_WHATSAPP_MSG ??
   'Bonjour Salam Travels CI, je souhaite avoir des informations pour organiser un voyage.'
 )
 export const WHATSAPP_LINK = `https://wa.me/${WHATSAPP_NUMBER}?text=${WHATSAPP_MSG}`
+
+// ── Réseaux sociaux ───────────────────────────────────────────
+export const SOCIAL = {
+  facebook:  import.meta.env.VITE_FACEBOOK_URL  ?? 'https://www.facebook.com/Salamtravelsci',
+  instagram: import.meta.env.VITE_INSTAGRAM_URL ?? 'https://www.instagram.com/salamtravelsci0',
+  tiktok:    import.meta.env.VITE_TIKTOK_URL    ?? 'https://www.tiktok.com/@salamtravelsci0',
+  whatsapp:  WHATSAPP_LINK,
+}
 
 export const NAV_LINKS = [
   { label: 'Accueil', href: '#accueil' },

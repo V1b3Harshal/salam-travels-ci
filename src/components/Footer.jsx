@@ -1,4 +1,4 @@
-import { NAV_LINKS, WHATSAPP_LINK, SERVICES, EMAIL, PHONE_DISPLAY } from '../constants'
+import { NAV_LINKS, WHATSAPP_LINK, SERVICES, EMAIL, PHONE_DISPLAY, SOCIAL } from '../constants'
 
 const WhatsAppIcon = () => (
   <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
@@ -69,7 +69,7 @@ export default function Footer() {
             {/* Social */}
             <div className="flex gap-3 mt-5">
               <a
-                href="https://www.facebook.com/Salamtravelsci"
+                href={SOCIAL.facebook}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-9 h-9 rounded-full bg-cream/8 flex items-center justify-center text-cream/50 hover:text-clay hover:bg-clay/15 transition-all btn-magnetic"
@@ -78,7 +78,7 @@ export default function Footer() {
                 <FacebookIcon />
               </a>
               <a
-                href="https://www.instagram.com/salamtravelsci0"
+                href={SOCIAL.instagram}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-9 h-9 rounded-full bg-cream/8 flex items-center justify-center text-cream/50 hover:text-clay hover:bg-clay/15 transition-all btn-magnetic"
@@ -87,7 +87,7 @@ export default function Footer() {
                 <InstagramIcon />
               </a>
               <a
-                href="https://www.tiktok.com/@salamtravelsci0"
+                href={SOCIAL.tiktok}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-9 h-9 rounded-full bg-cream/8 flex items-center justify-center text-cream/50 hover:text-clay hover:bg-clay/15 transition-all btn-magnetic"
@@ -96,7 +96,7 @@ export default function Footer() {
                 <TikTokIcon />
               </a>
               <a
-                href={WHATSAPP_LINK}
+                href={SOCIAL.whatsapp}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-9 h-9 rounded-full bg-cream/8 flex items-center justify-center text-cream/50 hover:text-clay hover:bg-clay/15 transition-all btn-magnetic"
