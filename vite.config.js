@@ -7,6 +7,10 @@ export default defineConfig(({ mode }) => {
 
   return {
     plugins: [react()],
-    base: env.VITE_APP_BASE_URL ?? '/salam-travels-ci/',
+    // En dev  → base '/'  pour accéder via localhost:5173
+    // En prod → base du .env pour GitHub Pages
+    base: mode === 'production'
+      ? (env.VITE_APP_BASE_URL ?? '/salam-travels-ci/')
+      : '/',
   }
 })
