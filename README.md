@@ -1,16 +1,61 @@
-# React + Vite
+# SALAM TRAVELS ✈️
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A gorgeous, premium travel booking showcase landing page engineered to optimize destination discovery and booking conversions. Featuring immersive horizontal destination scroll panels, buttery-smooth card hover interactions, and an ultra-responsive layout for modern devices.
 
-Currently, two official plugins are available:
+## 🚀 Key Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Stunning Destination Showcase**: A liquid, horizontal-scrolling card carousel highlighting exotic destinations across the globe.
+- **Cinematic Entrance Reveals**: Choreographed page entries and scroll reveals using GSAP for a high-end feel.
+- **Conversion-Optimized CTA Placements**: Elegant booking query overlays and direct customer communication forms.
+- **Featherweight Assets**: Complete optimization of all background images and icons for faster visual load speeds.
+- **Clean SPA Routing**: Includes complete single-page application router fallback redirects for absolute stability on static hosting solutions.
 
-## React Compiler
+## 🛠️ Technology Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Framework**: Vite + React 19 (High-performance reactive frontend)
+- **Animation**: GSAP 3 (ScrollTrigger and transition timelines)
+- **Icons**: Lucide React (Sleek minimalist stroke vectors)
+- **Styling**: Tailwind CSS v3 + PostCSS (Adaptive responsive grids and flex layouts)
 
-## Expanding the ESLint configuration
+## 💻 Development & Build Setup
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Prerequisites
+
+Ensure you have [Node.js](https://nodejs.org) (v18+ recommended) and npm installed.
+
+### Installation
+
+```bash
+# Clone the repository
+git clone https://github.com/V1b3Harshal/salam-travels-ci.git
+cd salam-travels-ci
+
+# Install dependencies
+npm install
+```
+
+### Local Development
+
+```bash
+# Run local Vite development server
+npm run dev
+```
+Open `http://localhost:5173` to view the live interface.
+
+### Production Build
+
+```bash
+# Compile and output highly optimized static assets
+npm run build
+```
+The compiled files are built inside the `/dist` directory, ready to serve statically.
+
+## ☁️ Deployment
+
+Perfectly optimized for static server distribution. For deployments on **Cloudflare Pages**:
+1. Connect your repository to your Cloudflare Pages dashboard.
+2. Select **Vite** preset or set **Build Command**: `npm run build` and **Output Directory**: `dist`.
+3. The embedded `public/_redirects` file automatically intercepts client-side routing refreshes for smooth SPA compatibility.
+
+---
+Developed with passion by **Harshal** 🚀
